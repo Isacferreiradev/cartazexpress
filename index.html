@@ -1,0 +1,4200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contratos Express — 100+ Modelos Profissionais Prontos pra Usar</title>
+
+  <!-- Google Fonts: Apenas Poppins com variações de espessura -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1602305797527012');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1602305797527012&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+
+
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids
+    async defer></script>
+
+
+
+  <style>
+    /* --------------------------------------------------
+       SISTEMA DE CORES E VARIÁVEIS (:root)
+       ESTILO DE ALTA CONVERSÃO AMARELADO (SHOPEE / MERCADO LIVRE / TIKTOK SHOP)
+    ----------------------------------------------------- */
+    :root {
+      --fundo: #FFFDE6;
+      /* Fundo sutilmente amarelado super quente e limpo */
+      --branco: #FFFFFF;
+      --amarelo: #FFD600;
+      /* Amarelo vibrante principal (Mercado Livre/Shopee) */
+      --amarelo-escuro: #E5BE00;
+      /* Amarelo hover */
+      --amarelo-suave: #FFFCE6;
+      /* Fundo amarelo suave para cards */
+      --verde: #1B8144;
+      /* Verde quente para preços e botões de compra */
+      --verde-escuro: #125C2F;
+      --charcoal: #2D2A2A;
+      /* Cinza escuro quente para textos */
+      --preto-puro: #111111;
+      /* Preto de impacto para títulos e seções */
+      --cinza-muted: #7E7873;
+      --borda: #EFEBE4;
+    }
+
+    /* Reset global */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--fundo);
+      color: var(--charcoal);
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    /* --------------------------------------------------
+       ANIMAÇÕES
+    ----------------------------------------------------- */
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.04);
+      }
+    }
+
+    @keyframes shake {
+
+      0%,
+      100% {
+        transform: translateX(0);
+      }
+
+      25% {
+        transform: translateX(-3px);
+      }
+
+      75% {
+        transform: translateX(3px);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
+    }
+
+    @keyframes marquee-gallery {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    .animate-pulse-btn {
+      animation: pulse 2s infinite ease-in-out;
+    }
+
+    .animate-shake {
+      animation: shake 2s infinite;
+    }
+
+    .animate-bounce-arrow {
+      animation: bounce 1.2s infinite ease-in-out;
+      display: inline-block;
+    }
+
+    .fade-el {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .fade-el.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Container utilitário */
+    .container {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        max-width: 768px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .container {
+        max-width: 1140px;
+      }
+    }
+
+    /* Estilo padrão para Ícones SVG Inline */
+    .svg-icon {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+
+    /* Correção para ícones de linha (stroke-only) */
+    svg:has(use[href="#icon-check"]),
+    svg:has(use[href="#icon-lightning"]),
+    svg:has(use[href="#icon-lock"]),
+    svg:has(use[href="#icon-trophy"]),
+    svg:has(use[href="#icon-warning"]),
+    .receive-check-item .svg-icon,
+    .testimonial-verified .svg-icon,
+    .testimonial-badge-result .svg-icon,
+    .hero-selo-item .svg-icon,
+    .plan-feature-item.yes .svg-icon {
+      fill: none !important;
+      stroke: currentColor !important;
+    }
+
+    .svg-vinho {
+      color: var(--amarelo-escuro);
+    }
+
+    .svg-verde {
+      color: var(--verde);
+    }
+
+    .svg-amarelo {
+      color: var(--amarelo);
+    }
+
+    /* Estilo Marca-Texto */
+    .highlight-yellow {
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 1: FAIXA DE VALIDADE TOPO
+    ----------------------------------------------------- */
+    .header-validity {
+      background-color: var(--amarelo);
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--preto-puro);
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 2: HERO (SUPER LIMPA)
+    ----------------------------------------------------- */
+    .hero {
+      padding: 32px 16px 48px;
+      text-align: center;
+      background-color: var(--fundo);
+    }
+
+    .hero-new-headline {
+      font-weight: 800;
+      font-size: clamp(26px, 6.5vw, 48px);
+      line-height: 1.15;
+      color: var(--preto-puro);
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+      text-transform: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--charcoal);
+      color: var(--amarelo);
+      font-size: clamp(11px, 2.8vw, 15px);
+      font-weight: 800;
+      padding: 6px 16px;
+      border-radius: 99px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: 0 4px 12px rgba(45, 42, 42, 0.1);
+      width: fit-content;
+      margin-bottom: 4px;
+    }
+
+    .hero-glow-text {
+      position: relative;
+      display: inline-block;
+      color: var(--preto-puro);
+      z-index: 1;
+    }
+
+    .hero-glow-text::after {
+      content: "";
+      position: absolute;
+      left: -6px;
+      right: -6px;
+      bottom: 2px;
+      height: 38%;
+      background-color: rgba(255, 214, 0, 0.5);
+      z-index: -1;
+      border-radius: 4px;
+      transform: skewX(-6deg);
+    }
+
+    /* Grid Colagem minimalista vetorizada */
+    .hero-visual {
+      max-width: 320px;
+      margin: 0 auto 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* CSS 3D document stack mockup */
+    .contracts-mockup-stack {
+      width: 290px;
+      height: 260px;
+      position: relative;
+      margin: 0 auto;
+      perspective: 800px;
+    }
+
+    .mockup-contract-sheet {
+      position: absolute;
+      width: 170px;
+      height: 220px;
+      background-color: var(--branco);
+      border-radius: 8px;
+      border: 1.5px solid var(--borda);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-sizing: border-box;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contract-blue {
+      left: 0;
+      bottom: 0;
+      transform: rotateZ(-12deg) translateZ(-10px);
+      z-index: 1;
+    }
+
+    .contract-green {
+      right: 10px;
+      top: 10px;
+      transform: rotateZ(8deg) translateZ(-5px);
+      z-index: 2;
+      border-color: #ccefd8;
+    }
+
+    .contract-dark {
+      left: 55px;
+      top: 20px;
+      transform: rotateZ(-2deg) translateZ(10px);
+      z-index: 3;
+      border-color: var(--charcoal);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .sheet-header {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 8px;
+      font-weight: 800;
+      color: var(--cinza-muted);
+      text-transform: uppercase;
+      border-bottom: 1px dotted var(--borda);
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .sheet-header svg {
+      width: 10px;
+      height: 10px;
+    }
+
+    .sheet-body {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .sheet-tag {
+      font-size: 7px;
+      font-weight: 800;
+      color: var(--amarelo-escuro);
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
+    }
+
+    .sheet-title {
+      font-size: 10px;
+      font-weight: 900;
+      color: var(--preto-puro);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .sheet-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .sheet-line {
+      height: 3px;
+      background-color: var(--gray-200);
+      border-radius: 2px;
+      width: 100%;
+    }
+
+    .sheet-line.short {
+      width: 60%;
+    }
+
+    .sheet-seal {
+      margin-top: auto;
+      align-self: flex-end;
+    }
+
+    .seal-badge {
+      font-size: 7px;
+      font-weight: 800;
+      background-color: var(--amarelo-suave);
+      color: var(--amarelo-escuro);
+      border: 1px solid var(--amarelo);
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .contract-blue .sheet-tag {
+      color: #3b82f6;
+    }
+
+    .contract-green .sheet-tag {
+      color: var(--verde);
+    }
+
+    .contract-green .seal-badge {
+      background-color: #e6f6ec;
+      color: var(--verde);
+      border-color: #ccefd8;
+    }
+
+    .contract-dark .sheet-tag {
+      color: var(--charcoal);
+    }
+
+    .contract-dark .seal-badge {
+      background-color: #fffde6;
+      color: #a37b00;
+      border-color: var(--amarelo);
+    }
+
+    /* Interaction on hover */
+    .contracts-mockup-stack:hover .contract-blue {
+      transform: rotateZ(-16deg) translateX(-15px) translateY(5px);
+    }
+
+    .contracts-mockup-stack:hover .contract-green {
+      transform: rotateZ(12deg) translateX(15px) translateY(-5px);
+    }
+
+    .contracts-mockup-stack:hover .contract-dark {
+      transform: scale(1.05) translateY(-5px);
+    }
+
+    .hero-description {
+      font-weight: 400;
+      font-size: 15px;
+      color: var(--charcoal);
+      max-width: 460px;
+      margin: 0 auto 24px;
+      line-height: 1.5;
+      padding: 0 8px;
+    }
+
+    /* Botão estilo Pill Amarelo */
+    .btn-pill-amarelo {
+      display: block;
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      border: none;
+      border-radius: 99px;
+      padding: 16px 28px;
+      font-weight: 800;
+      font-size: 18px;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(255, 214, 0, 0.35);
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.25s ease, transform 0.1s ease;
+
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-pill-amarelo:hover {
+      background-color: var(--amarelo-escuro);
+    }
+
+    /* Selos Hero */
+    .hero-selos {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-selo-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 600;
+      font-size: 11px;
+      color: var(--cinza-muted);
+    }
+
+    .hero-selo-item .svg-icon {
+      color: var(--verde);
+      width: 12px;
+      height: 12px;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 3: GALERIA AUTO-SCROLL
+    ----------------------------------------------------- */
+    .gallery-section {
+      background-color: var(--branco);
+      padding: 40px 0;
+      overflow: hidden;
+      border-top: 1px solid var(--borda);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .gallery-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--preto-puro);
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      padding: 0 16px;
+    }
+
+    .gallery-carousel-wrapper {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Fading premium edges */
+    .gallery-carousel-wrapper::before,
+    .gallery-carousel-wrapper::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .gallery-carousel-wrapper::before {
+      left: 0;
+      background: linear-gradient(to right, var(--branco) 0%, transparent 100%);
+    }
+
+    .gallery-carousel-wrapper::after {
+      right: 0;
+      background: linear-gradient(to left, var(--branco) 0%, transparent 100%);
+    }
+
+    .gallery-track {
+      display: flex;
+      width: max-content;
+      gap: 12px;
+      animation: marquee-gallery 26s linear infinite;
+    }
+
+    .gallery-track:hover {
+      animation-play-state: paused;
+    }
+
+    .gallery-card {
+      position: relative;
+      width: 190px;
+      height: 190px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--borda);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+      transition: all 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 768px) {
+      .gallery-card {
+        width: 250px;
+        height: 250px;
+      }
+    }
+
+    .mini-contract-sheet {
+      width: 100%;
+      height: 100%;
+      background-color: var(--branco);
+      padding: 16px 12px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .mini-icon {
+      width: 28px;
+      height: 28px;
+      background-color: var(--amarelo-suave);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--amarelo-escuro);
+      margin-bottom: 12px;
+    }
+
+    .mini-icon svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .mini-tag {
+      font-size: 8px;
+      font-weight: 800;
+      color: var(--cinza-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .mini-title {
+      font-size: 11px;
+      font-weight: 900;
+      color: var(--preto-puro);
+      line-height: 1.25;
+    }
+
+    @media (min-width: 768px) {
+      .mini-title {
+        font-size: 13px;
+      }
+
+      .mini-icon {
+        width: 36px;
+        height: 36px;
+        margin-bottom: 16px;
+      }
+    }
+
+    .gallery-card:hover {
+      border-color: var(--amarelo);
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(255, 214, 0, 0.20);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(45, 42, 42, 0.9) 0%, rgba(45, 42, 42, 0.4) 60%, transparent 100%);
+      padding: 6px;
+      text-align: center;
+    }
+
+    .gallery-tag {
+      font-weight: 700;
+      font-size: 11px;
+      color: var(--branco);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: block;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 4: O QUE VOCÊ VAI RECEBER
+    ----------------------------------------------------- */
+    .receive-section {
+      background-color: var(--fundo);
+      padding: 0 0 48px;
+    }
+
+    .receive-title-bar {
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      padding: 16px 20px;
+      text-align: center;
+      font-weight: 800;
+      font-size: clamp(16px, 4vw, 24px);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .receive-mockup-wrapper {
+      max-width: 320px;
+      margin: 32px auto 20px;
+      padding: 0 16px;
+      text-align: center;
+    }
+
+    /* Stack digital centralizado */
+    .digital-stack-css {
+      width: 200px;
+      height: 180px;
+      position: relative;
+      margin: 0 auto 16px;
+      perspective: 600px;
+    }
+
+    .digital-stack-sheet {
+      position: absolute;
+      width: 120px;
+      height: 150px;
+      background-color: var(--branco);
+      border-radius: 6px;
+      border: 1px solid var(--borda);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .digital-stack-sheet.back {
+      left: 10px;
+      top: 0;
+      transform: rotateZ(-8deg) scale(0.95);
+      z-index: 1;
+      opacity: 0.85;
+    }
+
+    .digital-stack-sheet.middle {
+      right: 10px;
+      top: 10px;
+      transform: rotateZ(6deg) scale(0.98);
+      z-index: 2;
+      opacity: 0.95;
+      border-color: #ccefd8;
+    }
+
+    .digital-stack-sheet.front {
+      left: 35px;
+      top: 15px;
+      transform: rotateZ(-2deg);
+      z-index: 3;
+      border-color: var(--amarelo);
+    }
+
+    /* Botão Acesso Imediato Verde */
+    .btn-acesso-imediato {
+      display: inline-block;
+      background-color: var(--verde);
+      color: var(--branco);
+      border-radius: 99px;
+      padding: 10px 28px;
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 16px;
+      box-shadow: 0 4px 10px rgba(27, 129, 68, 0.3);
+      text-decoration: none;
+      transition: background-color 0.25s ease;
+
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-acesso-imediato:hover {
+      background-color: var(--verde-escuro);
+    }
+
+    /* Lista de Itens */
+    .receive-cards-list {
+      max-width: 460px;
+      margin: 32px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .receive-card {
+      background-color: var(--branco);
+      border-radius: 14px;
+      padding: 24px 20px;
+      border: 1px solid var(--borda);
+      box-shadow: 0 4px 15px rgba(45, 42, 42, 0.03);
+    }
+
+    .receive-card-badge {
+      display: inline-block;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      font-weight: 800;
+      font-size: 10px;
+      padding: 4px 12px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+    }
+
+    .receive-card-title {
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--charcoal);
+      line-height: 1.3;
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .receive-card-desc {
+      font-weight: 400;
+      font-size: 13.5px;
+      color: var(--cinza-muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+
+    .receive-checklist {
+      border-top: 1px solid var(--borda);
+      padding-top: 12px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+
+    @media (min-width: 480px) {
+      .receive-checklist {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .receive-check-item {
+      font-weight: 600;
+      font-size: 12.5px;
+      color: var(--charcoal);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-align: left;
+    }
+
+    .receive-check-item .svg-icon {
+      color: var(--verde);
+      width: 14px;
+      height: 14px;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 5: IDEAL PARA VOCÊ
+    ----------------------------------------------------- */
+    .ideal-section {
+      background-color: var(--branco);
+      padding: 48px 16px;
+      border-top: 1px solid var(--borda);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .ideal-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: clamp(20px, 5.5vw, 30px);
+      color: var(--charcoal);
+      line-height: 1.2;
+      margin-bottom: 32px;
+    }
+
+    .ideal-title span {
+      color: var(--preto-puro);
+      background-color: var(--amarelo);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .ideal-list {
+      max-width: 460px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ideal-card-item {
+      background-color: var(--fundo);
+      border-radius: 8px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid var(--borda);
+      transition: transform 0.25s ease;
+    }
+
+    .ideal-card-item:hover {
+      transform: translateX(4px);
+    }
+
+    .ideal-emoji-check {
+      font-size: 22px;
+      margin-right: 2px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .ideal-card-text {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--charcoal);
+      line-height: 1.4;
+      text-align: left;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 6: BÔNUS EXCLUSIVOS
+    ----------------------------------------------------- */
+    .bonus-section {
+      background-color: var(--fundo);
+      padding: 48px 16px;
+    }
+
+    .bonus-pre {
+      text-align: center;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--charcoal);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .bonus-main-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: clamp(24px, 6vw, 36px);
+      color: var(--preto-puro);
+      margin-bottom: 24px;
+    }
+
+    .bonus-grid {
+      max-width: 460px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 992px) {
+      .bonus-grid {
+        max-width: 1000px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+    }
+
+    .bonus-card {
+      background-color: var(--branco);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--borda);
+      box-shadow: 0 4px 15px rgba(45, 42, 42, 0.03);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      padding: 0 !important;
+      min-height: 400px;
+    }
+
+    .bonus-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(45, 42, 42, 0.06);
+    }
+
+    .bonus-card-header {
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      padding: 10px 16px;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .bonus-cover-wrapper {
+      background-color: var(--amarelo-suave);
+      border-bottom: 1px solid var(--borda);
+      padding: 16px;
+      height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* 3D vector book mockup */
+    .book-3d {
+      width: 105px;
+      height: 145px;
+      position: relative;
+      transform-style: preserve-3d;
+      transform: rotateY(-18deg) rotateX(4deg);
+      transition: transform 0.5s ease;
+      box-shadow: 6px 10px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .bonus-card:hover .book-3d {
+      transform: rotateY(-4deg) rotateX(0deg) translateY(-6px) scale(1.04);
+    }
+
+    .book-3d-front {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--charcoal) 0%, #111111 100%);
+      border-radius: 2px 6px 6px 2px;
+      color: var(--amarelo);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-sizing: border-box;
+      border-left: 3px solid var(--amarelo);
+      z-index: 2;
+      text-align: left;
+    }
+
+    .book-3d-front .book-type {
+      font-size: 7.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      opacity: 0.8;
+      color: var(--branco);
+    }
+
+    .book-3d-front .book-title {
+      font-size: 11px;
+      font-weight: 900;
+      line-height: 1.2;
+      color: var(--amarelo);
+      margin-top: 4px;
+    }
+
+    .book-3d-front .book-icon {
+      margin: 8px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .book-3d-front .book-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--amarelo);
+      opacity: 0.9;
+    }
+
+    .book-3d-front .book-footer {
+      font-size: 7px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--branco);
+      opacity: 0.7;
+    }
+
+    .book-3d-spine {
+      position: absolute;
+      width: 12px;
+      height: 100%;
+      background: #1e1b1b;
+      left: 0;
+      transform: rotateY(-90deg);
+      transform-origin: left;
+      z-index: 1;
+    }
+
+    .book-3d-page {
+      position: absolute;
+      width: 100px;
+      height: 139px;
+      background: #ffffff;
+      top: 3px;
+      right: -2px;
+      transform: translateZ(-5px);
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+      border-radius: 0 4px 4px 0;
+      z-index: 0;
+    }
+
+    .bonus-card-body {
+      padding: 20px !important;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      text-align: left;
+    }
+
+    .bonus-card-title {
+      font-weight: 800;
+      font-size: 15.5px !important;
+      color: var(--preto-puro);
+      margin-bottom: 8px;
+    }
+
+    .bonus-card-desc {
+      font-size: 13px !important;
+      color: var(--cinza-muted);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .bonus-card-footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid #f0f0f0;
+      width: 100%;
+    }
+
+    .bonus-price-old {
+      font-size: 12px;
+      text-decoration: line-through;
+      color: #c93b3b;
+      font-weight: 700;
+    }
+
+    .bonus-price-free {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--branco);
+      background-color: var(--verde);
+      padding: 4px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+    }
+
+    /* Box Totalizadora de Bônus */
+    .bonus-total-card {
+      max-width: 380px;
+      margin: 32px auto 0;
+      background-color: var(--amarelo-suave);
+      border: 2px dashed var(--amarelo);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(45, 42, 42, 0.02);
+    }
+
+    .bonus-total-label {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--charcoal);
+      text-transform: uppercase;
+    }
+
+    .bonus-total-value {
+      font-weight: 800;
+      font-size: 32px;
+      color: var(--verde);
+      line-height: 1.1;
+      margin: 2px 0 6px;
+    }
+
+    .bonus-total-footer {
+      font-weight: 800;
+      font-size: 12px;
+      color: var(--amarelo);
+      background-color: var(--preto-puro);
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 99px;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 7: ESCOLHA O MELHOR PLANO (PLANOS)
+    ----------------------------------------------------- */
+    .pricing-section {
+      background-color: var(--branco);
+      padding: 48px 16px;
+      border-top: 1px solid var(--borda);
+    }
+
+    .pricing-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: clamp(24px, 6vw, 36px);
+      color: var(--preto-puro);
+      margin-bottom: 24px;
+    }
+
+    .pricing-title span {
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* Countdown Timer nos Planos */
+    .pricing-countdown-block {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .pricing-timer-label {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--charcoal);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+    }
+
+    .pricing-timer-container {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pricing-timer-box {
+      background-color: var(--preto-puro);
+      color: var(--amarelo);
+      font-weight: 800;
+      font-size: 26px;
+      border-radius: 6px;
+      padding: 6px 12px;
+      min-width: 48px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .pricing-timer-divider {
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--preto-puro);
+      animation: blink 1.2s infinite;
+    }
+
+    /* Grid Planos */
+    .pricing-grid {
+      max-width: 440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .pricing-grid {
+        max-width: 800px;
+        flex-direction: row;
+        align-items: stretch;
+      }
+    }
+
+    .plan-card-basic {
+      background-color: var(--branco) !important;
+      border: 1px solid var(--borda) !important;
+      border-radius: 12px !important;
+      padding: 24px 20px !important;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02) !important;
+      position: relative !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .plan-card-complete {
+      background-color: var(--branco) !important;
+      border: 2px solid var(--amarelo) !important;
+      border-radius: 12px !important;
+      padding: 0 0 24px 0 !important;
+      /* Sem padding no topo para o banner flush */
+      box-shadow: 0 10px 30px rgba(255, 214, 0, 0.08) !important;
+      position: relative !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .plan-card-complete-body {
+      padding: 24px 20px 0 20px;
+    }
+
+    .plan-mockup-wrapper {
+      margin: 16px auto 24px;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 180px;
+    }
+
+    /* CSS Document mockup basic */
+    .basic-mockup-css {
+      width: 110px;
+      height: 145px;
+      background-color: var(--branco);
+      border-radius: 6px;
+      border: 1.5px solid var(--borda);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+      padding: 10px;
+      box-sizing: border-box;
+      transform: rotateZ(-4deg);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+    }
+
+    .plan-card-basic:hover .basic-mockup-css {
+      transform: scale(1.05) rotateZ(0deg);
+    }
+
+    /* Destaque Completo Mockup bundle CSS */
+    .mockup-bundle-3d {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 180px;
+      perspective: 1000px;
+      position: relative;
+      margin-bottom: 24px;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+      overflow: hidden;
+      padding: 10px;
+      width: 100%;
+    }
+
+    .phone-mockup-3d {
+      width: 50px;
+      height: 90px;
+      background: #1a1a1a;
+      border: 2px solid #3a3a3a;
+      border-radius: 8px;
+      box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.2);
+      position: absolute;
+      right: 10%;
+      bottom: 12px;
+      transform: rotateY(-22deg) rotateX(6deg) translateZ(20px);
+      z-index: 5;
+      overflow: hidden;
+      padding: 3px;
+      box-sizing: border-box;
+    }
+
+    .phone-mockup-screen {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--verde) 0%, #111111 100%);
+      border-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: var(--branco);
+      font-weight: 800;
+      font-size: 7px;
+      text-align: center;
+      padding: 2px;
+      line-height: 1.1;
+      box-sizing: border-box;
+    }
+
+    .phone-mockup-screen span {
+      font-size: 4px;
+      color: var(--amarelo);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 2px;
+    }
+
+    /* Basic Warning Banner */
+    .basic-warning-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background-color: #fffde6;
+      border: 1px solid var(--amarelo);
+      color: #a37b00;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 99px;
+      width: fit-content;
+      margin: 0 auto 20px auto;
+    }
+
+    .basic-warning-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: #a37b00;
+    }
+
+    /* Complete Banner Flush Top */
+    .complete-flush-header {
+      background-color: var(--preto-puro);
+      color: var(--amarelo);
+      font-weight: 800;
+      font-size: 13.5px;
+      text-align: center;
+      padding: 10px 12px;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .complete-social-badge {
+      background-color: #e6f6ec;
+      border: 1px solid #ccefd8;
+      color: var(--verde);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 99px;
+      width: fit-content;
+      margin: 16px auto;
+      text-align: center;
+    }
+
+    .complete-bonus-pill {
+      background-color: var(--verde);
+      color: var(--branco);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 99px;
+      width: fit-content;
+      margin: 8px auto 16px auto;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .complete-3x-badge {
+      background-color: #c93b3b;
+      color: var(--branco);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 99px;
+      width: fit-content;
+      margin: 0 auto 16px auto;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .plan-title {
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--preto-puro);
+      margin-bottom: 16px;
+    }
+
+    .plan-title-complete {
+      font-weight: 800;
+      font-size: 22px;
+      color: var(--preto-puro);
+      margin-bottom: 16px;
+    }
+
+    .plan-feature-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--borda);
+      padding-bottom: 16px;
+    }
+
+    .plan-feature-item-emoji {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--charcoal);
+      font-weight: 600;
+      margin-bottom: 12px;
+      line-height: 1.4;
+      text-align: left;
+    }
+
+    .plan-feature-item-emoji span.emoji {
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .plan-price-old-styled {
+      font-size: 16px;
+      text-decoration: line-through;
+      color: #c93b3b;
+      font-weight: 700;
+      text-align: center;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .plan-price-main-styled {
+      font-size: clamp(44px, 9vw, 60px);
+      font-weight: 900;
+      color: var(--verde);
+      text-align: center;
+      margin: 0;
+      line-height: 1;
+    }
+
+    .plan-price-badge-save-styled {
+      background-color: #e6f6ec;
+      border: 1px solid #ccefd8;
+      color: var(--verde);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 6px;
+      width: fit-content;
+      margin: 10px auto;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .plan-price-badge-save-styled svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--verde);
+    }
+
+    /* Botão de Compra Verde */
+    .btn-plan-buy {
+      display: block;
+      width: 100%;
+      background-color: var(--verde);
+      color: var(--branco);
+      border: none;
+      border-radius: 99px;
+      padding: 14px 20px;
+      font-weight: 800;
+      font-size: 16px;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(27, 129, 68, 0.3);
+      transition: background-color 0.25s ease, transform 0.1s ease;
+
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-plan-buy:hover {
+      background-color: var(--verde-escuro);
+    }
+
+    .pricing-plan-vitalicio {
+      color: var(--cinza-muted);
+      font-weight: 700;
+      font-size: 11px;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 10px;
+      display: block;
+    }
+
+    .pricing-plan-alert-red {
+      color: #c93b3b;
+      font-weight: 800;
+      font-size: 13px;
+      text-align: center;
+      margin-top: 6px;
+      display: block;
+      line-height: 1.4;
+    }
+
+    /* Seta animada vermelha */
+    .pricing-bouncing-arrow-container {
+      display: flex;
+      justify-content: center;
+      margin: 12px 0 4px 0;
+    }
+
+    .pricing-bouncing-arrow {
+      width: 32px;
+      height: 32px;
+      background-color: #c93b3b;
+      color: var(--branco);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 900;
+      animation: bouncePricingArrow 1.2s infinite alternate;
+      box-shadow: 0 4px 10px rgba(201, 59, 59, 0.3);
+    }
+
+    @keyframes bouncePricingArrow {
+      0% {
+        transform: translateY(0);
+      }
+
+      100% {
+        transform: translateY(6px);
+      }
+    }
+
+    /* Rodapé dos Planos */
+    .pricing-footer {
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .pricing-footer-tag {
+      font-weight: 800;
+      font-size: 12px;
+      color: var(--cinza-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .payment-icons-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      align-items: center;
+      opacity: 0.85;
+    }
+
+    .payment-icon-svg {
+      height: 22px;
+      display: block;
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 8: DEPOIMENTOS
+    ----------------------------------------------------- */
+    .testimonials-section {
+      background-color: var(--fundo);
+      padding: 48px 16px;
+      border-top: 1px solid var(--borda);
+    }
+
+    .testimonials-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .testimonials-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      border: none;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 6px 16px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .testimonials-badge .svg-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--preto-puro);
+    }
+
+    .testimonials-title {
+      font-weight: 800;
+      font-size: clamp(22px, 5.5vw, 32px);
+      color: var(--preto-puro);
+      margin-top: 10px;
+    }
+
+    .testimonials-grid {
+      max-width: 460px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 992px) {
+      .testimonials-grid {
+        max-width: 1000px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+    }
+
+    .testimonial-card {
+      background-color: var(--branco);
+      border-radius: 14px;
+      padding: 24px 20px;
+      border: 1px solid var(--borda);
+      box-shadow: 0 4px 15px rgba(45, 42, 42, 0.03);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease;
+      text-align: left;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .testimonial-verified {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background-color: var(--verde);
+      color: var(--branco);
+      font-weight: 800;
+      font-size: 8.5px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .testimonial-verified .svg-icon {
+      width: 9px;
+      height: 9px;
+      color: var(--branco);
+    }
+
+    .testimonial-user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-right: 80px;
+      /* Evita colisões */
+    }
+
+    .testimonial-avatar {
+      background-color: var(--amarelo-suave);
+      color: var(--charcoal);
+      border: 1px solid var(--amarelo);
+      font-weight: 800;
+      font-size: 16px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .testimonial-user-name {
+      font-weight: 800;
+      font-size: 13.5px;
+      color: var(--preto-puro);
+      line-height: 1.2;
+    }
+
+    .testimonial-user-meta {
+      font-weight: 500;
+      font-size: 10.5px;
+      color: var(--cinza-muted);
+      display: block;
+    }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 2px;
+      color: var(--amarelo-escuro);
+      margin-bottom: 10px;
+    }
+
+    .testimonial-stars .svg-icon {
+      width: 14px;
+      height: 14px;
+    }
+
+    .testimonial-text {
+      font-weight: 400;
+      font-size: 13.5px;
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .testimonial-badge-result {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      background-color: var(--amarelo-suave);
+      color: var(--preto-puro);
+      font-weight: 700;
+      font-size: 11px;
+      padding: 4px 12px;
+      border-radius: 99px;
+      border: 1px solid var(--amarelo);
+    }
+
+    .testimonial-badge-result .svg-icon {
+      width: 12px;
+      height: 12px;
+      color: var(--verde);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 9: NÚMEROS DE PROVA
+    ----------------------------------------------------- */
+    .proof-numbers-section {
+      background-color: var(--preto-puro);
+      padding: 32px 16px;
+      color: var(--branco);
+      border-top: none;
+      border-bottom: none;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 460px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .proof-grid {
+        max-width: 800px;
+      }
+    }
+
+    .proof-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .proof-number {
+      font-weight: 800;
+      font-size: clamp(20px, 6.5vw, 44px);
+      color: var(--amarelo);
+      line-height: 1.1;
+      margin-bottom: 2px;
+    }
+
+    .proof-label {
+      font-weight: 800;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 10: GARANTIA
+    ----------------------------------------------------- */
+    .guarantee-section {
+      background-color: var(--branco);
+      padding: 48px 16px;
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .guarantee-card {
+      background-color: var(--amarelo-suave);
+      border: 2px dashed var(--amarelo);
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+      max-width: 440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(45, 42, 42, 0.03);
+    }
+
+    .guarantee-icon-wrapper {
+      color: var(--amarelo-escuro);
+      margin-bottom: 16px;
+    }
+
+    .guarantee-icon-wrapper .svg-icon {
+      width: 48px;
+      height: 48px;
+    }
+
+    .guarantee-title {
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--preto-puro);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .guarantee-subtitle {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--verde);
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .guarantee-text {
+      font-weight: 400;
+      font-size: 13.5px;
+      color: var(--cinza-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .btn-guarantee-buy {
+      display: inline-block;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      border: none;
+      border-radius: 99px;
+      padding: 12px 32px;
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(255, 214, 0, 0.25);
+      transition: background-color 0.25s ease, transform 0.1s ease;
+
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-guarantee-buy:hover {
+      background-color: var(--amarelo-escuro);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 11: FAQ
+    ----------------------------------------------------- */
+    .faq-section {
+      background-color: var(--fundo);
+      padding: 48px 16px;
+    }
+
+    .faq-wrapper {
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .faq-title {
+      font-weight: 800;
+      font-size: clamp(22px, 6vw, 32px);
+      color: var(--preto-puro);
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .accordion-item {
+      background-color: var(--branco);
+      border-radius: 10px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      border: 1px solid var(--borda);
+      box-shadow: 0 2px 8px rgba(45, 42, 42, 0.01);
+      transition: border-color 0.2s ease;
+    }
+
+    .accordion-item:hover {
+      border-color: var(--amarelo);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--preto-puro);
+      cursor: pointer;
+      text-align: left;
+      transition: color 0.25s ease;
+    }
+
+    .accordion-trigger:hover {
+      color: var(--amarelo-escuro);
+    }
+
+    .accordion-icon {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--amarelo-escuro);
+      line-height: 1;
+      transition: transform 0.3s ease;
+      margin-left: 12px;
+      flex-shrink: 0;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+      padding: 0 20px;
+    }
+
+    .accordion-text {
+      font-weight: 400;
+      font-size: 13.5px;
+      color: var(--cinza-muted);
+      line-height: 1.55;
+      padding-bottom: 16px;
+      text-align: left;
+    }
+
+    .accordion-item.active .accordion-icon {
+      transform: rotate(45deg);
+    }
+
+    /* --------------------------------------------------
+       SEÇÃO 12: CTA FINAL
+    ----------------------------------------------------- */
+    .final-cta-section {
+      background-color: var(--preto-puro);
+      padding: 48px 16px;
+      text-align: center;
+      color: var(--branco);
+      border-top: 4px solid var(--amarelo);
+    }
+
+    .final-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      border: none;
+      box-shadow: none;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 6px 14px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .final-title {
+      font-weight: 900;
+      font-size: clamp(22px, 6vw, 36px);
+      color: var(--branco);
+      margin-top: 12px;
+      line-height: 1.1;
+    }
+
+    .final-subtitle {
+      font-weight: 500;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 440px;
+      margin: 8px auto 24px;
+      line-height: 1.4;
+    }
+
+    .final-price-box {
+      margin-bottom: 20px;
+    }
+
+    .final-price-value {
+      font-weight: 900;
+      font-size: clamp(42px, 8.5vw, 56px);
+      color: var(--verde);
+      line-height: 1;
+    }
+
+    .final-price-desc {
+      font-weight: 700;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.6);
+      margin-top: 4px;
+    }
+
+    .footer-legal {
+      margin-top: 48px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 24px;
+      font-size: 10.5px;
+      color: #888888;
+      line-height: 1.6;
+    }
+
+    /* --- ESTILOS EXTRAS DE REORGANIZAÇÃO --- */
+
+    /* Por que Escolher */
+    .choose-section {
+      background: linear-gradient(180deg, var(--branco) 0%, var(--fundo) 100%);
+      padding: 64px 16px 72px;
+      border-top: 1px solid var(--borda);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .choose-section::before {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(255, 214, 0, 0.18) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .choose-section::after {
+      content: "";
+      position: absolute;
+      bottom: -100px;
+      left: -100px;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(255, 214, 0, 0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .choose-header {
+      text-align: center;
+      margin-bottom: 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .choose-pre-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--preto-puro);
+      color: var(--amarelo);
+      font-weight: 800;
+      font-size: 11px;
+      padding: 6px 16px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .choose-pre-badge::before {
+      content: "★";
+      color: var(--amarelo);
+      font-size: 12px;
+    }
+
+    .choose-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: clamp(26px, 6.2vw, 38px);
+      color: var(--preto-puro);
+      margin-bottom: 12px;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .choose-title span {
+      position: relative;
+      display: inline-block;
+      color: var(--preto-puro);
+      z-index: 1;
+    }
+
+    .choose-title span::after {
+      content: "";
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      bottom: 4px;
+      height: 38%;
+      background-color: rgba(255, 214, 0, 0.55);
+      z-index: -1;
+      border-radius: 4px;
+      transform: skewX(-6deg);
+    }
+
+    .choose-subtitle {
+      font-weight: 500;
+      font-size: 14.5px;
+      color: var(--cinza-muted);
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+
+    .choose-grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (min-width: 768px) {
+      .choose-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .choose-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .choose-card {
+      background-color: var(--branco);
+      border: 1px solid var(--borda);
+      border-radius: 18px;
+      padding: 28px 22px 24px;
+      text-align: left;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .choose-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--amarelo) 0%, var(--amarelo-escuro) 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .choose-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 36px rgba(255, 214, 0, 0.18);
+      border-color: var(--amarelo);
+    }
+
+    .choose-card:hover::before {
+      opacity: 1;
+    }
+
+    .choose-card-number {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      font-weight: 900;
+      font-size: 38px;
+      color: var(--borda);
+      line-height: 1;
+      letter-spacing: -0.04em;
+      transition: color 0.3s ease;
+      pointer-events: none;
+    }
+
+    .choose-card:hover .choose-card-number {
+      color: var(--amarelo);
+    }
+
+    .choose-icon-wrapper {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, var(--amarelo) 0%, var(--amarelo-escuro) 100%);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 16px rgba(255, 214, 0, 0.35);
+      position: relative;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .choose-card:hover .choose-icon-wrapper {
+      transform: scale(1.06) rotate(-4deg);
+    }
+
+    .choose-icon-wrapper svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--preto-puro);
+      fill: none;
+      stroke-width: 2.2;
+    }
+
+    .choose-card-title {
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--preto-puro);
+      margin-bottom: 8px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .choose-card-desc {
+      font-size: 13.5px;
+      color: var(--cinza-muted);
+      line-height: 1.55;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .choose-card-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: auto;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--verde);
+      background-color: #e6f6ec;
+      border: 1px solid #ccefd8;
+      padding: 4px 10px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      width: fit-content;
+    }
+
+    .choose-card-tag::before {
+      content: "✓";
+      font-size: 11px;
+      font-weight: 900;
+    }
+
+    /* Faixa de CTA Amarela */
+    .choose-cta-bar {
+      background-color: var(--amarelo-suave);
+      padding: 32px 16px;
+      text-align: center;
+      border-top: 1px solid rgba(0, 0, 0, 0.04);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-choose-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--amarelo);
+      color: var(--preto-puro);
+      font-weight: 800;
+      font-size: clamp(14px, 4vw, 17px);
+      padding: 14px 40px;
+      border-radius: 99px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .btn-choose-cta:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+      background-color: var(--amarelo-escuro);
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    /* Modal de Upsell / Desconto Especial */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.85);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 99999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-content {
+      background-color: #fff;
+      width: 90%;
+      max-width: 420px;
+      padding: 36px 24px;
+      border: 4px solid #000;
+      box-shadow: 8px 8px 0px #000;
+      position: relative;
+      font-family: inherit;
+      text-align: center;
+      border-radius: 4px;
+      box-sizing: border-box;
+      transform: translateY(20px);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-overlay.active .modal-content {
+      transform: translateY(0);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 18px;
+      font-size: 28px;
+      font-weight: 900;
+      color: #000;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .modal-header h2 {
+      font-size: 26px;
+      font-weight: 900;
+      color: #000;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .modal-header h3 {
+      font-size: 24px;
+      font-weight: 900;
+      color: #000;
+      margin: 4px 0 12px;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .modal-header p {
+      font-size: 14px;
+      color: #333;
+      font-weight: 700;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .highlight-orange {
+      color: #f39c12;
+      font-weight: 800;
+    }
+
+    .modal-price-box {
+      border: 2px dashed #000;
+      padding: 14px 20px;
+      margin: 20px auto;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      box-sizing: border-box;
+    }
+
+    .price-old {
+      color: #999;
+      font-size: 18px;
+      text-decoration: line-through;
+      font-weight: 800;
+    }
+
+    .price-new {
+      color: #1bcd6c;
+      font-size: 32px;
+      font-weight: 900;
+    }
+
+    .modal-features-list {
+      text-align: left;
+      margin: 20px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .modal-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13.5px;
+      color: #000;
+      font-weight: 700;
+      line-height: 1.35;
+      border-bottom: 1px dotted #e2e2e2;
+      padding-bottom: 8px;
+    }
+
+    .modal-feature-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .modal-feature-item .check-icon {
+      color: #1bcd6c;
+      font-weight: 900;
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .btn-modal-accept {
+      background-color: #1bcd6c;
+      color: #fff;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0px #000;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 16px;
+      width: 100%;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+      display: block;
+      text-align: center;
+      text-decoration: none;
+
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-modal-accept:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px #000;
+    }
+
+    .link-modal-decline {
+      display: inline-block;
+      margin-top: 16px;
+      color: #777;
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: underline;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .link-modal-decline:hover {
+      color: #333;
+    }
+
+    /* Notificação de Venda Flutuante (Prova Social) */
+    .sales-notification-toast {
+      position: fixed;
+      top: 20px;
+      bottom: auto;
+      left: 20px;
+      background-color: #fff;
+      border: 3px solid #000;
+      box-shadow: 6px 6px 0px #000;
+      border-radius: 6px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      z-index: 99999;
+      max-width: 340px;
+      width: calc(100% - 40px);
+      box-sizing: border-box;
+      opacity: 0;
+      transform: translateY(-30px);
+      transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      pointer-events: none;
+    }
+
+    .sales-notification-toast.active {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .notification-icon-wrapper {
+      width: 38px;
+      height: 38px;
+      background-color: var(--amarelo);
+      border: 2px solid #000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .notification-icon {
+      width: 18px;
+      height: 18px;
+      color: #000;
+      fill: none !important;
+      stroke: currentColor !important;
+      stroke-width: 2.5px;
+    }
+
+    .notification-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-align: left;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .notification-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: #000;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .notification-action {
+      font-size: 12px;
+      font-weight: 500;
+      color: #333;
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .notification-action .highlight-product {
+      color: #e02424;
+      font-weight: 800;
+    }
+
+    .notification-meta {
+      font-size: 11px;
+      color: #777;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    /* Mobile adjustment */
+    @media (max-width: 480px) {
+      .sales-notification-toast {
+        top: 12px;
+        bottom: auto;
+        left: 12px;
+        width: calc(100% - 24px);
+        max-width: none;
+        padding: 10px 14px;
+      }
+    }
+  </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2072726847462310');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2072726847462310&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- UTMify Script -->
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids
+    async defer></script>
+</head>
+
+<body>
+
+  <!-- SVGS VETORIAIS REUTILIZÁVEIS -->
+  <svg style="display: none;">
+    <!-- Checkmark -->
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+        d="M20 6L9 17l-5-5" />
+    </symbol>
+    <!-- Lightning -->
+    <symbol id="icon-lightning" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+        d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+    </symbol>
+    <!-- Fire -->
+    <symbol id="icon-fire" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 23c-5.52 0-10-4.48-10-10 0-4.75 5.07-8.1 5.07-8.1s.38-.25.56-.05c.18.2.06.59-.06.79-1.38 2.22-1.07 5.02.82 6.91 1.61 1.61 3.53 1.25 4.31.25.78-.99.5-3.07-.63-4.52-.75-.97-.88-2.28-.31-3.23.44-.73 1.34-1.05 1.34-1.05s.31-.11.41.13c1.07 2.54-.12 6.13-.12 6.13s1.25-1.56 2.81-.5c1.88 1.28 2.12 3.99 1.06 6.06-1.5 2.94-4.25 4.97-5.26 7.18-.32.69-.06 1.48.56 1.83.62.35 1.31.18 1.63-.44.75-1.47 1.94-2.82 2.94-4.13.19-.25.56-.19.63.13.78 3.52-1.44 6.78-4.95 6.78z" />
+    </symbol>
+    <!-- Gift -->
+    <symbol id="icon-gift" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+    </symbol>
+    <!-- Lock -->
+    <symbol id="icon-lock" viewBox="0 0 24 24">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="2.5" />
+      <path fill="none" stroke="currentColor" stroke-width="2.5" d="M7 11V7a5 5 0 0 1 10 0v4" />
+    </symbol>
+    <!-- Trophy -->
+    <symbol id="icon-trophy" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a6 6 0 0 1 6 6v5a6 6 0 0 1-6 6 6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z" />
+    </symbol>
+    <!-- Star -->
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+    </symbol>
+    <!-- Warning Triangle -->
+    <symbol id="icon-warning" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+      <line fill="none" stroke="currentColor" stroke-width="2" x1="12" y1="9" x2="12" y2="13" />
+      <line fill="none" stroke="currentColor" stroke-width="2" x1="12" y1="17" x2="12.01" y2="17" />
+    </symbol>
+  </svg>
+
+  <!-- SEÇÃO 1: FAIXA DE VALIDADE TOPO -->
+  <header class="header-validity" id="dynamic-date-bar">
+    OFERTA LIMITADA — ENCERRA EM BREVE
+  </header>
+
+  <main>
+    <!-- SEÇÃO 2: HERO (SUPER LIMPA) -->
+    <section class="hero">
+      <div class="container">
+
+        <h1 class="hero-new-headline fade-el">
+          <span class="hero-badge">100% Editáveis em Word + PDF</span>
+          <span style="font-size: clamp(30px, 7.5vw, 52px); font-weight: 900; line-height: 1.1;">+200 Contratos
+            Profissionais</span>
+          <span class="hero-glow-text" style="font-size: clamp(20px, 5vw, 32px); font-weight: 700;">Prontos pra
+            Usar</span>
+        </h1>
+
+        <!-- Visual da Capa -->
+        <div class="hero-visual fade-el">
+          <img src="assets/hero-contratos-stack.png" alt="100+ modelos de contratos profissionais prontos pra usar"
+            style="max-width:340px; width:100%; height:auto; filter: drop-shadow(0 24px 48px rgba(0,0,0,0.16));">
+        </div>
+
+        <p class="hero-description fade-el">
+          Tenha acesso imediato a mais de 100 modelos de contratos blindados e editáveis. Proteja seus negócios, evite
+          calotes e garanta total segurança jurídica em minutos.
+        </p>
+
+        <!-- Botão CTA Principal -->
+        <a href="#planos" class="btn-pill-amarelo animate-pulse-btn fade-el" style="white-space: nowrap;">
+          Quero me proteger por R$ 9,90
+        </a>
+
+        <!-- Selos do Hero -->
+        <div class="hero-selos fade-el">
+          <div class="hero-selo-item">
+            <svg class="svg-icon">
+              <use href="#icon-check" />
+            </svg>
+            Compra 100% Segura
+          </div>
+          <div class="hero-selo-item">
+            <svg class="svg-icon">
+              <use href="#icon-lightning" />
+            </svg>
+            Acesso Imediato
+          </div>
+          <div class="hero-selo-item">
+            <svg class="svg-icon">
+              <use href="#icon-lock" />
+            </svg>
+            7 Dias de Garantia
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: GALERIA AUTO-SCROLL -->
+    <section class="gallery-section">
+      <h2 class="gallery-title fade-el">MODELOS DE CONTRATOS INCLUSOS NO PACK</h2>
+
+      <div class="gallery-carousel-wrapper fade-el">
+        <div class="gallery-track">
+          <!-- Bloco 1: Imagens reais dos contratos -->
+          <div class="gallery-card">
+            <img src="assets/galeria-01.png" alt="Contrato Serviços Gerais"
+              style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Serviços Gerais</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-02.png" alt="Contrato Locação" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Locação</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-03.png" alt="Contrato Veículos" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Veículos</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-04.png" alt="Acordo de Confidencialidade"
+              style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Confidencialidade</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-05.png" alt="Parceria Comercial" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Negócios</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-06.png" alt="Locação Comercial" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Locação Comercial</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-07.png" alt="Contrato PJ/MEI" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Contrato PJ</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-08.png" alt="Direitos de Imagem" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Direitos de Imagem</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-09.png" alt="Empreitada de Obra" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Empreitada</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-10.png" alt="Comodato de Imóvel" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Comodato</span></div>
+          </div>
+
+          <!-- Bloco 2: Duplicado para loop infinito -->
+          <div class="gallery-card">
+            <img src="assets/galeria-01.png" alt="Contrato Serviços Gerais"
+              style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Serviços Gerais</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-02.png" alt="Contrato Locação" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Locação</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-03.png" alt="Contrato Veículos" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Veículos</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-04.png" alt="Acordo de Confidencialidade"
+              style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Confidencialidade</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-05.png" alt="Parceria Comercial" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Negócios</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-06.png" alt="Locação Comercial" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Locação Comercial</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-07.png" alt="Contrato PJ/MEI" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Contrato PJ</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-08.png" alt="Direitos de Imagem" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Direitos de Imagem</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-09.png" alt="Empreitada de Obra" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Empreitada</span></div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/galeria-10.png" alt="Comodato de Imóvel" style="width:100%;height:100%;object-fit:cover;">
+            <div class="gallery-overlay"><span class="gallery-tag">Comodato</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: O QUE VOCÊ VAI RECEBER -->
+    <section class="receive-section">
+      <h2 class="receive-title-bar">O QUE VOCÊ VAI RECEBER</h2>
+
+      <div class="container">
+        <!-- Mockup Visual -->
+        <div class="receive-mockup-wrapper fade-el">
+          <img src="assets/mockup-o-que-voce-vai-receber.png" alt="Pack de contratos profissionais"
+            style="max-width:280px; width:100%; height:auto; filter: drop-shadow(0 12px 24px rgba(0,0,0,0.12)); margin-bottom:16px;">
+          <div>
+            <a href="#planos" class="btn-acesso-imediato">ACESSO IMEDIATO</a>
+          </div>
+        </div>
+
+        <!-- Lista de Cards -->
+        <div class="receive-cards-list">
+
+          <!-- ITEM 01 -->
+          <div class="receive-card fade-el">
+            <span class="receive-card-badge">ITEM 01</span>
+            <h3 class="receive-card-title">100+ MODELOS DE CONTRATOS EDITÁVEIS (WORD + PDF)</h3>
+            <p class="receive-card-desc">Mais de 100 modelos de contratos completos, validados judicialmente, prontos
+              para preencher e usar no celular ou computador.</p>
+            <div class="receive-checklist">
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Compra e Venda de Veículos</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Locação Residencial / Comercial</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Prestação de Serviços PJ/MEI</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Acordo de Confidencialidade</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Parcerias e Sociedades</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Prestação de Serviços Gerais</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> Comodatos e Empréstimos</div>
+              <div class="receive-check-item"><svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg> E muito mais...</div>
+            </div>
+          </div>
+
+          <!-- ITEM 02 -->
+          <div class="receive-card fade-el">
+            <span class="receive-card-badge">ITEM 02</span>
+            <h3 class="receive-card-title">GUIA PASSO A PASSO DE ASSINATURA DIGITAL</h3>
+            <p class="receive-card-desc" style="margin-bottom:0;">Aprenda a assinar digitalmente e colher assinaturas de
+              seus clientes de forma 100% gratuita através do Gov.br ou plataformas digitais com validade jurídica
+              garantida por lei.</p>
+          </div>
+
+          <!-- ITEM 03 -->
+          <div class="receive-card fade-el">
+            <span class="receive-card-badge">ITEM 03</span>
+            <h3 class="receive-card-title">SUPORTE EXCLUSIVO E ATUALIZAÇÕES</h3>
+            <p class="receive-card-desc" style="margin-bottom:0;">Tenha acesso vitalício a toda a nossa biblioteca de
+              contratos, recebendo atualizações legislativas automáticas e suporte por 12 meses via WhatsApp para
+              dúvidas comuns de preenchimento.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE ESCOLHER NOSSOS CONTRATOS -->
+    <section class="choose-section">
+      <div class="container">
+        <h2 class="choose-title fade-el">Por que escolher nossos <span>Contratos</span>?</h2>
+
+        <div class="choose-grid">
+          <!-- CARD 1 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Segurança jurídica real</h3>
+            <p class="choose-card-desc">Evite calotes, atrasos e dores de cabeça judiciais com termos blindados e
+              cláusulas de multa validadas.</p>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Preenchimento em 5 minutos</h3>
+            <p class="choose-card-desc">Processo extremamente rápido: basta abrir no Word ou celular e preencher os
+              dados nos espaços em branco.</p>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Economia com advogados</h3>
+            <p class="choose-card-desc">Poupe centenas ou milhares de reais em consultas e elaborações de contratos
+              particulares comuns.</p>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 8v4l3 3" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Modelos 100% atualizados</h3>
+            <p class="choose-card-desc">Documentos em total conformidade com o Código Civil brasileiro e jurisprudência
+              jurídica recente.</p>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+                <path d="M3 20h18" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Uso vitalício e imediato</h3>
+            <p class="choose-card-desc">Compre o pack uma única vez e tenha os modelos salvos para usar e duplicar
+              quantas vezes precisar.</p>
+          </div>
+
+          <!-- CARD 6 -->
+          <div class="choose-card fade-el">
+            <div class="choose-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12" />
+                <rect x="2" y="7" width="20" height="5" />
+                <line x1="12" y1="22" x2="12" y2="7" />
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+              </svg>
+            </div>
+            <h3 class="choose-card-title">Suporte VIP garantido</h3>
+            <p class="choose-card-desc">Não fique sozinho: nossa equipe de suporte está pronta para lhe ajudar nas
+              dúvidas de preenchimento via WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE CTA DEBAIXO DA SEÇÃO -->
+    <div class="choose-cta-bar">
+      <a href="#planos" class="btn-choose-cta">Quero proteger meus acordos agora! →</a>
+    </div>
+
+    <!-- SEÇÃO 5: IDEAL PARA VOCÊ QUE DESEJA -->
+    <section class="ideal-section">
+      <div class="container">
+
+        <h2 class="ideal-title fade-el">Ideal <span>para você</span> que:</h2>
+
+        <div class="ideal-list">
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Vende veículos, terrenos, imóveis e precisa de segurança nas transações</p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">É freelancer, autônomo, MEI e quer garantir que receberá pelo serviço prestado
+            </p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Quer formalizar parcerias de negócios ou sociedades de forma limpa e objetiva</p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Pretende alugar um imóvel residencial ou comercial sem correr riscos</p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Quer economizar muito dinheiro sem abrir mão de segurança jurídica de alto nível
+            </p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Precisa de contratos prontos e formatados no celular para envio imediato</p>
+          </div>
+
+          <div class="ideal-card-item fade-el">
+            <span class="ideal-emoji-check">✅</span>
+            <p class="ideal-card-text">Deseja evitar disputas judiciais com termos perfeitamente delimitados por escrito
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6: BÔNUS EXCLUSIVOS -->
+    <section class="bonus-section">
+      <div class="container">
+
+        <p class="bonus-pre fade-el">Comprando hoje o Plano Completo...</p>
+        <h2 class="bonus-main-title fade-el">6 BÔNUS EXCLUSIVOS</h2>
+
+        <div class="bonus-grid">
+
+          <!-- BÔNUS 01 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#01 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-01-assinatura-digital.png" alt="Guia de Assinatura Digital"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">GUIA ASSINATURA DIGITAL</h3>
+              <p class="bonus-card-desc">Como colher assinaturas com plena validade jurídica usando o Gov.br ou
+                ferramentas gratuitas.</p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$37</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BÔNUS 02 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#02 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-02-recibos-prontos.png" alt="Pack de Recibos Prontos"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">PACK DE RECIBOS</h3>
+              <p class="bonus-card-desc">Modelos de recibos profissionais de quitação e pagamento prontos para edição.
+              </p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$27</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BÔNUS 03 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#03 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-03-cobranca-amigavel.png" alt="Notificações de Cobrança Amigável"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">NOTIFICAÇÕES DE COBRANÇA</h3>
+              <p class="bonus-card-desc">Modelos de mensagens e cartas para cobrar clientes em atraso de forma
+                diplomática.</p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$47</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BÔNUS 04 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#04 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-04-checklist-seguranca.png" alt="Checklist de Segurança Contratual"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">CHECKLIST DE SEGURANÇA</h3>
+              <p class="bonus-card-desc">Passo a passo visual rápido para analisar e assinar qualquer acordo sem deixar
+                pontas soltas.</p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$27</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BÔNUS 05 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#05 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-05-provas-whatsapp.png" alt="Produção de Provas Jurídicas"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">PRODUÇÃO DE PROVAS JURÍDICAS</h3>
+              <p class="bonus-card-desc">Como salvar conversas, e-mails e áudios de forma válida para servir de prova na
+                justiça.</p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$37</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BÔNUS 06 -->
+          <div class="bonus-card fade-el">
+            <div class="bonus-card-header">
+              <span>#06 - BÔNUS HOJE!</span>
+            </div>
+            <div class="bonus-cover-wrapper">
+              <img src="assets/bonus-06-rescisao-amigavel.png" alt="Termo de Rescisão Amigável"
+                style="max-height:148px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18));">
+            </div>
+            <div class="bonus-card-body">
+              <h3 class="bonus-card-title">TERMO DE RESCISÃO AMIGÁVEL</h3>
+              <p class="bonus-card-desc">Modelos prontos para encerrar qualquer contrato de maneira pacífica e
+                juridicamente perfeita.</p>
+              <div class="bonus-card-footer-row">
+                <span class="bonus-price-old">De R$27</span>
+                <span class="bonus-price-free">GRÁTIS HOJE</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Box de valor acumulado -->
+        <div class="bonus-total-card fade-el">
+          <p class="bonus-total-label">Valor Total dos Bônus:</p>
+          <p class="bonus-total-value">R$ 202,00</p>
+          <p class="bonus-total-footer">TUDO INCLUÍDO DE GRAÇA HOJE</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 7: PLANOS DE PREÇO -->
+    <section class="pricing-section" id="planos">
+      <div class="container">
+
+        <h2 class="pricing-title fade-el">Escolha o <span>Melhor Plano</span> Para Você!</h2>
+
+        <!-- Timer Oferta (Urgência) -->
+        <div class="pricing-countdown-block fade-el">
+          <p class="pricing-timer-label">Oferta Especial — Termina em:</p>
+          <div class="pricing-timer-container">
+            <div class="pricing-timer-box" id="timer-hour">23</div>
+            <span class="pricing-timer-divider">:</span>
+            <div class="pricing-timer-box" id="timer-min">59</div>
+            <span class="pricing-timer-divider">:</span>
+            <div class="pricing-timer-box" id="timer-sec">59</div>
+          </div>
+        </div>
+
+        <!-- Grid de Planos -->
+        <div class="pricing-grid">
+
+          <!-- Plano Básico -->
+          <div class="plan-card-basic fade-el">
+            <div>
+              <div class="basic-warning-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                  <line x1="12" y1="9" x2="12" y2="13" />
+                  <line x1="12" y1="17" x2="12.01" y2="17" />
+                </svg>
+                Você está perdendo os bônus
+              </div>
+              <h3 class="plan-title"
+                style="text-align:center; font-weight:800; font-size:22px; color:var(--preto-puro); margin-bottom:12px;">
+                Plano Básico</h3>
+
+              <!-- Mockup Básico -->
+              <div class="plan-mockup-wrapper">
+                <img src="assets/mockup-plano-basico.png" alt="Plano Básico — 50 modelos de contratos"
+                  style="max-height:160px; width:auto; object-fit:contain; filter: drop-shadow(0 8px 20px rgba(0,0,0,0.10)); transition: transform 0.3s ease;">
+              </div>
+
+              <div class="plan-feature-list">
+                <div class="plan-feature-item-emoji">
+                  <span class="emoji">✅</span>
+                  50 Contratos Essenciais
+                </div>
+                <div class="plan-feature-item-emoji">
+                  <span class="emoji">✅</span>
+                  Modelos Editáveis em Word e PDF
+                </div>
+                <div class="plan-feature-item-emoji">
+                  <span class="emoji">✅</span>
+                  Acesso Vitalício Imediato
+                </div>
+                <div class="plan-feature-item-emoji" style="color: #c93b3b; opacity: 0.85;">
+                  <span class="emoji">❌</span>
+                  Sem os 6 Bônus Exclusivos
+                </div>
+                <div class="plan-feature-item-emoji" style="color: #c93b3b; opacity: 0.85;">
+                  <span class="emoji">❌</span>
+                  Sem suporte VIP no WhatsApp
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <span class="plan-price-old-styled">De R$ 47,00</span>
+              <p class="plan-price-main-styled">R$ 9,90</p>
+              <span class="pricing-plan-vitalicio">Acesso vitalício imediato</span>
+              <button class="btn-plan-buy btn-buy-basic">QUERO O BÁSICO</button>
+              <span class="pricing-plan-alert-red">92% das pessoas aproveitam a oferta abaixo:</span>
+              <div class="pricing-bouncing-arrow-container">
+                <div class="pricing-bouncing-arrow">↓</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Plano Completo (Destaque Principal) -->
+          <div class="plan-card-complete fade-el">
+            <!-- Flush Top Header -->
+            <div class="complete-flush-header">
+              ⭐ Mais Escolhido ⭐
+            </div>
+
+            <div class="plan-card-complete-body">
+              <div>
+                <div class="complete-social-badge">
+                  +15.489 pessoas escolheram essa oferta
+                </div>
+                <h3 class="plan-title-complete"
+                  style="text-align:center; font-weight:800; font-size:24px; color:var(--preto-puro); margin-bottom:8px;">
+                  Plano Completo</h3>
+
+                <div class="complete-bonus-pill">
+                  TODOS OS BÔNUS INCLUSOS
+                </div>
+
+                <!-- Mockup Completo -->
+                <div class="plan-mockup-wrapper">
+                  <img src="assets/mockup-plano-completo.png" alt="Plano Completo — 100+ modelos de contratos + 6 bônus"
+                    style="max-height:170px; width:auto; object-fit:contain; filter: drop-shadow(0 10px 24px rgba(0,0,0,0.12));">
+                </div>
+
+                <div class="complete-3x-badge">
+                  🔥 2x Mais Conteúdo
+                </div>
+
+                <div class="plan-feature-list">
+                  <div class="plan-feature-item-emoji">
+                    <span class="emoji">✅</span>
+                    TUDO DO PLANO BÁSICO+
+                  </div>
+                  <div class="plan-feature-item-emoji">
+                    <span class="emoji">✅</span>
+                    100+ Modelos de Contratos Profissionais
+                  </div>
+                  <div class="plan-feature-item-emoji">
+                    <span class="emoji">✅</span>
+                    Suporte VIP via WhatsApp por 12 meses
+                  </div>
+                  <div class="plan-feature-item-emoji">
+                    <span class="emoji">✅</span>
+                    Atualizações gratuitas de leis
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Guia de Assinatura Digital
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Pack de Recibos Prontos
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Notificações de Cobrança Amigável
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Checklist de Segurança Contratual
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Guia de Provas Jurídicas
+                  </div>
+                  <div class="plan-feature-item-emoji" style="color: var(--verde);">
+                    <span class="emoji">✅</span>
+                    BÔNUS: Termo de Rescisão Amigável
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <span class="plan-price-old-styled">De R$ 97,00</span>
+                <p class="plan-price-main-styled">R$ 19,90</p>
+                <div class="plan-price-badge-save-styled">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 12 20 22 4 22 4 12" />
+                    <rect x="2" y="7" width="20" height="5" />
+                    <line x1="12" y1="22" x2="12" y2="7" />
+                    <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                    <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+                  </svg>
+                  Você economiza R$ 77,10 hoje
+                </div>
+                <button class="btn-plan-buy btn-buy-complete animate-pulse-btn">QUERO O PLANO COMPLETO</button>
+                <span class="pricing-plan-vitalicio">Acesso vitalício imediato</span>
+                <span class="pricing-plan-alert-red" style="font-size: 12.5px; margin-top: 4px;">APROVEITE AGORA: Você
+                  não vai encontrar esse preço depois!</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Selos de pagamento -->
+        <div class="pricing-footer fade-el">
+          <p class="pricing-footer-tag">COMPRA SEGURA E INTEGRALMENTE PROTEGIDA</p>
+          <div class="payment-icons-row">
+            <svg class="payment-icon-svg" viewBox="0 0 48 32" width="36">
+              <rect width="48" height="32" rx="4" fill="#1A1A1A" />
+              <path
+                d="M16.5 10l-1.8 8.1h-2.3L14.2 10h2.3zm8.3 0c-.5-.2-1.3-.4-2.1-.4-2.3 0-3.9 1.1-3.9 2.8 0 1.2 1.1 1.9 2 2.3.9.4 1.2.7 1.2 1.1 0 .6-.8.9-1.5.9-1 0-1.7-.2-2.3-.5l-.3-.1-.3 2.1c.6.3 1.8.5 2.9.5 2.4 0 4-1.1 4-2.9 0-1-1.2-1.7-2.4-2.2-.7-.4-1.2-.6-1.2-1 0-.4.5-.8 1.4-.8.8 0 1.4.2 1.9.4l.2.1.3-2.1zm8.3 5.4l1-5.4h-2.2l-1.3 3.5-.7-3.5H27l2.8 6.5-2.2 4.9h2.3l6.2-11.4zM9 10h2.2l1.4 6.5.6-3.1-1.1-3.4H9z"
+                fill="#FFF" />
+            </svg>
+            <svg class="payment-icon-svg" viewBox="0 0 48 32" width="36">
+              <rect width="48" height="32" rx="4" fill="#1A1A1A" />
+              <circle cx="20" cy="16" r="8" fill="#EB001B" />
+              <circle cx="28" cy="16" r="8" fill="#F79E1B" fill-opacity="0.8" />
+            </svg>
+            <svg class="payment-icon-svg" viewBox="0 0 48 32" width="36">
+              <rect width="48" height="32" rx="4" fill="#1A1A1A" />
+              <path d="M24 8.5l-6.5 6.5 6.5 6.5 6.5-6.5L24 8.5zm0 2.5l4 4-4 4-4-4 4-4z" fill="#32BCAD" />
+              <path d="M24 11.5l-2.5 2.5 2.5 2.5 2.5-2.5-2.5-2.5zm0 1l1.5 1.5-1.5 1.5-1.5-1.5 1.5-1.5z" fill="#FFF" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 8: DEPOIMENTOS -->
+    <section class="testimonials-section">
+      <div class="container">
+
+        <div class="testimonials-header fade-el">
+          <span class="testimonials-badge">
+            <svg class="svg-icon">
+              <use href="#icon-star" />
+            </svg>
+            CLIENTES REAIS E PROTEGIDOS
+          </span>
+          <h2 class="testimonials-title">O que nossos clientes estão achando</h2>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card fade-el">
+            <div>
+              <span class="testimonial-verified">
+                <svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg>
+                VERIFICADO
+              </span>
+              <div class="testimonial-user">
+                <div class="testimonial-avatar">RM</div>
+                <div>
+                  <span class="testimonial-user-name">Roberto Medeiros</span>
+                  <span class="testimonial-user-meta">Sorocaba - SP · Cliente há 3 semanas</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+              </div>
+              <p class="testimonial-text">"Trabalho como designer autônomo e no início do mês passado levei um calote
+                horrível de R$ 1.500 por fazer serviço sem contrato. Comprei o Plano Completo, usei o contrato de
+                prestação de serviços na semana seguinte com um cliente novo. Ele tentou atrasar o pagamento na entrega,
+                mas quando apontei a cláusula de multa que tem no contrato, ele fez o Pix na mesma hora! Valeu cada
+                centavo."</p>
+            </div>
+            <span class="testimonial-badge-result">
+              <svg class="svg-icon">
+                <use href="#icon-check" />
+              </svg>
+              Multa contratual paga imediatamente
+            </span>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card fade-el">
+            <div>
+              <span class="testimonial-verified">
+                <svg class="svg-icon">
+                  <use href="#icon-check" />
+                </svg>
+                VERIFICADO
+              </span>
+              <div class="testimonial-user">
+                <div class="testimonial-avatar">SD</div>
+                <div>
+                  <span class="testimonial-user-name">Sandra Dias</span>
+                  <span class="testimonial-user-meta">Rio de Janeiro - RJ · Cliente há 1 mês</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+                <svg class="svg-icon">
+                  <use href="#icon-star" />
+                </svg>
+              </div>
+              <p class="testimonial-text">"Faço locação de temporada e venda de terrenos na minha região. Gastava uma
+                fortuna com advogados para redigir contratos simples de aluguel. Com esses modelos de contratos, em 5
+                minutos abro no Word, preencho os dados e mando pro cliente. Eles assinam online pelo Gov.br seguindo as
+                dicas do bônus. Economizei mais de R$ 800 só no primeiro mês!"</p>
+            </div>
+            <span class="testimonial-badge-result">
+              <svg class="svg-icon">
+                <use href="#icon-check" />
+              </svg>
+              Economia de R$ 800+ mensais
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 9: NÚMEROS DE PROVA -->
+    <section class="proof-numbers-section">
+      <div class="container">
+        <div class="proof-grid">
+
+          <div class="proof-item">
+            <span class="proof-number" data-target="15800">+0</span>
+            <span class="proof-label">Pessoas protegidas</span>
+          </div>
+
+          <div class="proof-item">
+            <span class="proof-number" data-target="7">0 Dias</span>
+            <span class="proof-label">Garantia total</span>
+          </div>
+
+          <div class="proof-item">
+            <span class="proof-number" data-target="0">R$ 0,00</span>
+            <span class="proof-label">Burocracia Jurídica</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 10: GARANTIA -->
+    <section class="guarantee-section">
+      <div class="container">
+        <div class="guarantee-card fade-el">
+
+          <div class="guarantee-icon-wrapper" style="margin-bottom:20px;">
+            <img src="assets/selo-garantia-7dias.png" alt="Garantia 7 dias — satisfação ou reembolso"
+              style="width:130px; height:130px; object-fit:contain;">
+          </div>
+          <h2 class="guarantee-title">GARANTIA TOTAL DE 7 DIAS</h2>
+          <p class="guarantee-subtitle">RISCO ZERO PARA VOCÊ</p>
+          <p class="guarantee-text">Baixe e use os contratos. Se em até 7 dias você não achar que o material é de
+            qualidade profissional extrema ou não se sentir totalmente seguro, devolvemos todo o seu dinheiro. Basta um
+            e-mail. Sem burocracia ou letras miúdas!</p>
+          <a href="#planos" class="btn-guarantee-buy">TESTAR SEM RISCOS</a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 11: FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="faq-wrapper">
+
+          <h2 class="faq-title fade-el">Perguntas Frequentes</h2>
+
+          <div class="accordion-item fade-el">
+            <button class="accordion-trigger">
+              Como vou receber o material?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="accordion-text">O envio é 100% digital e imediato! Assim que o seu pagamento for confirmado (no
+                Pix cai na hora), você receberá um e-mail com os dados de acesso para baixar o e-book das receitas, os
+                modelos em Word/PDF e todos os bônus no seu celular ou computador.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item fade-el">
+            <button class="accordion-trigger">
+              Eu realmente não entendo nada de leis, consigo usar?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="accordion-text">Com certeza! Todos os modelos vêm prontos e estruturados com as cláusulas
+                necessárias. Você só precisa preencher as lacunas em branco com os seus dados pessoais (nome, CPF,
+                endereço) e as condições comerciais específicas do seu acordo (valores, prazos).</p>
+            </div>
+          </div>
+
+          <div class="accordion-item fade-el">
+            <button class="accordion-trigger">
+              Como edito os contratos? Preciso de programas pagos?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="accordion-text">Os contratos vêm em formato Word (.docx), que é 100% compatível com qualquer
+                editor de texto gratuito (Google Docs, Word online, editores de celular ou PC). Não há necessidade de
+                comprar licenças adicionais.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item fade-el">
+            <button class="accordion-trigger">
+              Os contratos têm validade legal sem ir ao cartório?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="accordion-text">Sim! De acordo com a lei brasileira, o contrato assinado entre as partes tem
+                validade judicial plena. E seguindo as dicas do nosso Guia de Assinatura Digital, você pode assinar
+                digitalmente de graça de forma totalmente legal sem precisar ir física e burocraticamente ao cartório
+                reconhecer firma.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item fade-el">
+            <button class="accordion-trigger">
+              O pagamento é seguro?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="accordion-text">Sim, totalmente seguro! O pagamento é processado por uma das maiores e mais
+                seguras plataformas de produtos digitais do Brasil, com criptografia SSL militar de ponta a ponta. Você
+                também conta com nossa garantia incondicional de 7 dias para testar.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 12: CTA FINAL -->
+    <section class="final-cta-section">
+      <div class="container">
+
+        <span class="final-badge fade-el">
+          <svg class="svg-icon">
+            <use href="#icon-fire" />
+          </svg>
+          ÚLTIMA CHANCE
+        </span>
+        <h2 class="final-title fade-el">NÃO DEIXE A SUA SEGURANÇA JURÍDICA PARA DEPOIS</h2>
+        <p class="final-subtitle fade-el">Mais de 15.800 pessoas já estão trabalhando e fechando negócios com total
+          tranquilidade no Brasil. Chegou a sua vez!</p>
+
+        <div class="final-price-box fade-el">
+          <p class="final-price-value">R$ 19,90</p>
+          <p class="final-price-desc">plano completo com todos os bônus inclusos</p>
+        </div>
+
+        <a href="#planos" class="btn-pill-amarelo animate-pulse-btn fade-el" style="max-width:400px;">
+          QUERO ME PROTEGER AGORA
+        </a>
+
+        <footer class="footer-legal">
+          <p>© 2026 Contratos Express Lucrativos. Todos os direitos reservados.</p>
+          <p style="margin-top: 6px; opacity: 0.6;">A comercialização deste produto digital é feita de forma segura e em
+            total conformidade com a legislação brasileira vigente.</p>
+        </footer>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Notificação de Vendas (Prova Social) -->
+  <div id="sales-notification" class="sales-notification-toast">
+    <div class="notification-icon-wrapper">
+      <svg class="notification-icon">
+        <use href="#icon-lightning" />
+      </svg>
+    </div>
+    <div class="notification-content">
+      <p class="notification-name" id="notif-name">Ricardo</p>
+      <p class="notification-action" id="notif-action">acabou de comprar o <span class="highlight-product"
+          id="notif-product">Plano Completo</span></p>
+      <p class="notification-meta" id="notif-meta">há 2 minutos • Rio de Janeiro - RJ</p>
+    </div>
+  </div>
+
+  <!-- Modal de Upsell / Desconto Especial -->
+  <div id="discount-modal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+
+      <div class="modal-header">
+        <h2>ESPERE!</h2>
+        <h3>OFERTA ESPECIAL 🔥</h3>
+        <p>Leve o <span class="highlight-orange">Plano Completo</span> com um desconto exclusivo de última hora!</p>
+      </div>
+
+      <div class="modal-price-box">
+        <span class="price-old">R$ 19,90</span>
+        <span class="price-new">R$ 14,90</span>
+      </div>
+
+      <div class="modal-features-list">
+        <div class="modal-feature-item">
+          <span class="check-icon">✓</span>
+          <span>Tudo do Plano Completo (100+ Contratos em Word/PDF)</span>
+        </div>
+        <div class="modal-feature-item">
+          <span class="check-icon">✓</span>
+          <span>Todos os 6 Bônus Exclusivos Inclusos de Graça</span>
+        </div>
+        <div class="modal-feature-item">
+          <span class="check-icon">✓</span>
+          <span>Suporte VIP via WhatsApp por 12 meses</span>
+        </div>
+        <div class="modal-feature-item">
+          <span class="check-icon">✓</span>
+          <span>Acesso Vitalício + Atualizações Legais Gratuitas</span>
+        </div>
+      </div>
+
+      <a href="https://secret21.pay.yampi.com.br/r/I72PMRK9QA" class="btn-modal-accept">QUERO O COMPLETO POR R$
+        14,90</a>
+
+      <a href="https://secret21.pay.yampi.com.br/r/LN7Y4Q0MYC" class="link-modal-decline">NÃO, QUERO CONTINUAR COM O
+        PLANO
+        BÁSICO</a>
+    </div>
+  </div>
+
+  <!-- COMPORTAMENTOS JAVASCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      // ==========================================
+      // 1. DATA DINÂMICA NA BARRA SUPERIOR
+      // ==========================================
+      const updateValidityDate = () => {
+        const dateBar = document.getElementById("dynamic-date-bar");
+        if (!dateBar) return;
+
+        const now = new Date();
+        const day = String(now.getDate()).padStart(2, '0');
+        const month = String(now.getMonth() + 1).padStart(2, '0');
+        const year = now.getFullYear();
+
+        dateBar.textContent = `OFERTA LIMITADA — VÁLIDA ATÉ ${day}/${month}/${year}`;
+      };
+
+      updateValidityDate();
+
+
+      // ==========================================
+      // 2. COUNTDOWN TIMER DE URGÊNCIA (PERSISTENTE)
+      // ==========================================
+      const initCountdown = () => {
+        const STORAGE_KEY = "contratos_timer_target";
+        let targetTime = localStorage.getItem(STORAGE_KEY);
+        const currentTime = new Date().getTime();
+
+        if (!targetTime || parseInt(targetTime) < currentTime) {
+          const hours24 = 24 * 60 * 60 * 1000;
+          targetTime = currentTime + hours24;
+          localStorage.setItem(STORAGE_KEY, targetTime.toString());
+        } else {
+          targetTime = parseInt(targetTime);
+        }
+
+        const updateTimer = () => {
+          const now = new Date().getTime();
+          const diff = targetTime - now;
+
+          if (diff <= 0) {
+            clearInterval(timerInterval);
+            const hourEl = document.getElementById("timer-hour");
+            const minEl = document.getElementById("timer-min");
+            const secEl = document.getElementById("timer-sec");
+            if (hourEl) hourEl.textContent = "00";
+            if (minEl) minEl.textContent = "00";
+            if (secEl) secEl.textContent = "00";
+
+            document.querySelectorAll(".btn-pill-amarelo, .btn-plan-buy, .btn-guarantee-buy, .btn-acesso-imediato").forEach(btn => {
+              btn.style.pointerEvents = "none";
+              btn.style.opacity = "0.5";
+              btn.textContent = "OFERTA ENCERRADA";
+            });
+            return;
+          }
+
+          const hours = Math.floor(diff / (1000 * 60 * 60));
+          const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+          const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+          const hoursStr = String(hours).padStart(2, '0');
+          const minutesStr = String(minutes).padStart(2, '0');
+          const secondsStr = String(seconds).padStart(2, '0');
+
+          const hourEl = document.getElementById("timer-hour");
+          const minEl = document.getElementById("timer-min");
+          const secEl = document.getElementById("timer-sec");
+          if (hourEl) hourEl.textContent = hoursStr;
+          if (minEl) minEl.textContent = minutesStr;
+          if (secEl) secEl.textContent = secondsStr;
+        };
+
+        updateTimer();
+        const timerInterval = setInterval(updateTimer, 1000);
+      };
+
+      initCountdown();
+
+
+      // ==========================================
+      // 3. FADE-IN EM ELEMENTOS AO ENTRAR NA TELA
+      // ==========================================
+      const initScrollFade = () => {
+        const fadeElements = document.querySelectorAll(".fade-el");
+
+        const observerOptions = {
+          root: null,
+          threshold: 0.1,
+          rootMargin: "0px 0px -40px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        fadeElements.forEach(el => observer.observe(el));
+      };
+
+      initScrollFade();
+
+
+      // ==========================================
+      // 4. CONTADORES NUMÉRICOS ANIMADOS
+      // ==========================================
+      const initCounters = () => {
+        const proofSection = document.querySelector(".proof-numbers-section");
+        if (!proofSection) return;
+
+        let animated = false;
+
+        const animateValue = (element, start, end, duration, formatFn) => {
+          let startTime = null;
+
+          const easeOutQuad = (t) => t * (2 - t);
+
+          const step = (timestamp) => {
+            if (!startTime) startTime = timestamp;
+            const progress = Math.min((timestamp - startTime) / duration, 1);
+            const easedProgress = easeOutQuad(progress);
+            const currentValue = start + easedProgress * (end - start);
+
+            element.textContent = formatFn(currentValue);
+
+            if (progress < 1) {
+              window.requestAnimationFrame(step);
+            } else {
+              element.textContent = formatFn(end);
+            }
+          };
+
+          window.requestAnimationFrame(step);
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && !animated) {
+              animated = true;
+
+              // 1. Pessoas Protegidas
+              const count1 = document.querySelector('[data-target="15800"]');
+              if (count1) {
+                animateValue(count1, 0, 15800, 1500, (val) => `+${Math.floor(val).toLocaleString('pt-BR')}`);
+              }
+
+              // 2. Garantia
+              const count2 = document.querySelector('[data-target="7"]');
+              if (count2) {
+                animateValue(count2, 0, 7, 1500, (val) => `${Math.floor(val)} Dias`);
+              }
+
+              // 3. Burocracia
+              const count3 = document.querySelector('[data-target="0"]');
+              if (count3) {
+                animateValue(count3, 0, 0, 1500, (val) => `R$ ${val.toFixed(2).replace('.', ',')}`);
+              }
+            }
+          });
+        }, { threshold: 0.1 });
+
+        observer.observe(proofSection);
+      };
+
+      initCounters();
+
+
+      // ==========================================
+      // 5. ACCORDION FAQ
+      // ==========================================
+      const initAccordion = () => {
+        const accordionTriggers = document.querySelectorAll(".accordion-trigger");
+
+        accordionTriggers.forEach(trigger => {
+          trigger.addEventListener("click", function () {
+            const item = this.parentElement;
+            const content = this.nextElementSibling;
+            const isActive = item.classList.contains("active");
+
+            document.querySelectorAll(".accordion-item").forEach(otherItem => {
+              if (otherItem !== item) {
+                otherItem.classList.remove("active");
+                otherItem.querySelector(".accordion-content").style.maxHeight = null;
+              }
+            });
+
+            if (isActive) {
+              item.classList.remove("active");
+              content.style.maxHeight = null;
+            } else {
+              item.classList.add("active");
+              content.style.maxHeight = content.scrollHeight + "px";
+            }
+          });
+        });
+      };
+
+      initAccordion();
+
+
+      // ==========================================
+      // 6. SCROLL SUAVE E DIRECIONAMENTO
+      // ==========================================
+      const initSmoothScroll = () => {
+        const ctaLinks = document.querySelectorAll('a[href^="#planos"], .btn-acesso-imediato, .btn-guarantee-buy');
+
+        ctaLinks.forEach(link => {
+          link.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetSection = document.getElementById("planos");
+            if (targetSection) {
+              targetSection.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+
+        // Modal de desconto para o Plano Básico (Downsell)
+        const modal = document.getElementById("discount-modal");
+        const closeBtn = document.querySelector(".modal-close");
+        const acceptBtn = document.querySelector(".btn-modal-accept");
+        const declineLink = document.querySelector(".link-modal-decline");
+
+        const openModal = () => {
+          if (modal) {
+            modal.classList.add("active");
+            document.body.classList.add("modal-open");
+          }
+        };
+
+        const closeModal = () => {
+          if (modal) {
+            modal.classList.remove("active");
+            document.body.classList.remove("modal-open");
+          }
+        };
+
+        // Captura do botão do plano básico
+        document.querySelectorAll(".btn-plan-buy").forEach(btn => {
+          btn.addEventListener("click", (e) => {
+            if (btn.classList.contains("btn-buy-basic")) {
+              e.preventDefault();
+              openModal();
+            } else {
+              window.location.href = "https://secret21.pay.yampi.com.br/r/7A7VPP8SMS" + window.location.search;
+            }
+          });
+        });
+
+        // Eventos do modal
+        if (closeBtn) {
+          closeBtn.addEventListener("click", closeModal);
+        }
+
+        if (declineLink) {
+          declineLink.addEventListener("click", (e) => {
+            e.preventDefault();
+            closeModal();
+            window.location.href = "https://secret21.pay.yampi.com.br/r/LN7Y4Q0MYC" + window.location.search;
+          });
+        }
+
+        if (acceptBtn) {
+          acceptBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            closeModal();
+            window.location.href = "https://secret21.pay.yampi.com.br/r/I72PMRK9QA" + window.location.search;
+          });
+        }
+
+        if (modal) {
+          modal.addEventListener("click", (e) => {
+            if (e.target === modal) {
+              closeModal();
+            }
+          });
+        }
+
+
+      };
+
+
+      // ==========================================
+      // 7. NOTIFICAÇÃO DE VENDAS DINÂMICA
+      // ==========================================
+      const initSalesNotification = () => {
+        const toast = document.getElementById("sales-notification");
+        const nameEl = document.getElementById("notif-name");
+        const productEl = document.getElementById("notif-product");
+        const metaEl = document.getElementById("notif-meta");
+
+        if (!toast) return;
+
+        const names = [
+          "Amanda Silva", "Beatriz Costa", "Camila Souza", "Clara Oliveira", "Eduarda Santos",
+          "Fernanda Lima", "Gabriela Rocha", "Isabela Gomes", "Juliana Martins", "Larissa Ferreira",
+          "Letícia Cardoso", "Mariana Alves", "Natália Ribeiro", "Patrícia Teixeira", "Renata Carvalho",
+          "Sofia Mendes", "Tânia Pinheiro", "Vanessa Cunha", "Carla Nascimento", "Aline Rodrigues"
+        ];
+
+        const products = [
+          "Plano Completo", "Plano Básico", "Plano Completo", "Plano Completo"
+        ];
+
+        const cities = [
+          "São Paulo - SP", "Rio de Janeiro - RJ", "Belo Horizonte - MG", "Porto Alegre - RS",
+          "Curitiba - PR", "Salvador - BA", "Fortaleza - CE", "Recife - PE", "Goiânia - GO",
+          "Brasília - DF", "Manaus - AM", "Belém - PA", "Campinas - SP", "Florianópolis - SC",
+          "Vitória - ES", "Natal - RN", "Maceió - AL", "João Pessoa - PB", "Aracaju - SE"
+        ];
+
+        const times = [
+          "há 1 minuto", "há 2 minutos", "há 3 minutos", "há 30 segundos", "há 45 segundos",
+          "há 15 segundos", "há 4 minutos", "há 5 minutos"
+        ];
+
+        const showNotification = () => {
+          const name = names[Math.floor(Math.random() * names.length)];
+          const product = products[Math.floor(Math.random() * products.length)];
+          const city = cities[Math.floor(Math.random() * cities.length)];
+          const time = times[Math.floor(Math.random() * times.length)];
+
+          nameEl.textContent = name.split(" ")[0];
+          productEl.textContent = product;
+          metaEl.textContent = `${time} • ${city}`;
+
+          toast.classList.add("active");
+
+          setTimeout(() => {
+            toast.classList.remove("active");
+          }, 5000);
+        };
+
+        // Inicia após 4 segundos e repete a cada 12 segundos
+        setTimeout(() => {
+          showNotification();
+          setInterval(showNotification, 12000);
+        }, 4000);
+      };
+
+      initSalesNotification();
+      initSmoothScroll();
+
+    });
+  </script>
+</body>
+
+</html>
